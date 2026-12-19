@@ -1,0 +1,1600 @@
+{
+  "best": "LSTM",
+  "models": {
+    "Conv1D": {
+      "history": [
+        {
+          "activity_acc": 0.08080808073282242,
+          "activity_loss": 2.1380534172058105,
+          "location_acc": 0.40656566619873047,
+          "location_loss": 1.2650874853134155,
+          "loss": 3.681553840637207,
+          "presence_acc": 0.8409585952758789,
+          "presence_loss": 0.27678999304771423,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 2.091931104660034,
+          "val_location_acc": 0.28282827138900757,
+          "val_location_loss": 1.3773305416107178,
+          "val_loss": 4.154441833496094,
+          "val_presence_acc": 0.94017094373703,
+          "val_presence_loss": 0.32842332124710083
+        },
+        {
+          "activity_acc": 0.14393939077854156,
+          "activity_loss": 2.019685745239258,
+          "location_acc": 0.5909090638160706,
+          "location_loss": 0.9328125715255737,
+          "loss": 3.061694622039795,
+          "presence_acc": 0.984749436378479,
+          "presence_loss": 0.10495615750551224,
+          "val_activity_acc": 0.09090909361839294,
+          "val_activity_loss": 1.9819271564483643,
+          "val_location_acc": 0.1818181872367859,
+          "val_location_loss": 1.9578510522842407,
+          "val_loss": 4.440515995025635,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.11917747557163239
+        },
+        {
+          "activity_acc": 0.12121212482452393,
+          "activity_loss": 2.0190865993499756,
+          "location_acc": 0.7121211886405945,
+          "location_loss": 0.6889296174049377,
+          "loss": 2.757575511932373,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.05275673419237137,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 2.1244516372680664,
+          "val_location_acc": 0.17171716690063477,
+          "val_location_loss": 2.209521770477295,
+          "val_loss": 4.790504455566406,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.04486329108476639
+        },
+        {
+          "activity_acc": 0.1540404111146927,
+          "activity_loss": 1.9610106945037842,
+          "location_acc": 0.7777777910232544,
+          "location_loss": 0.5334850549697876,
+          "loss": 2.536468982696533,
+          "presence_acc": 1.0,
+          "presence_loss": 0.04239145666360855,
+          "val_activity_acc": 0.12121212482452393,
+          "val_activity_loss": 2.1058592796325684,
+          "val_location_acc": 0.2525252401828766,
+          "val_location_loss": 1.8807289600372314,
+          "val_loss": 4.422971725463867,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.05630360543727875
+        },
+        {
+          "activity_acc": 0.2070707082748413,
+          "activity_loss": 1.8627339601516724,
+          "location_acc": 0.8636363744735718,
+          "location_loss": 0.41340509057044983,
+          "loss": 2.3057966232299805,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.029081540182232857,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 2.5250604152679443,
+          "val_location_acc": 0.23232322931289673,
+          "val_location_loss": 2.953613042831421,
+          "val_loss": 6.0041046142578125,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.009481580927968025
+        },
+        {
+          "activity_acc": 0.21969696879386902,
+          "activity_loss": 1.8679356575012207,
+          "location_acc": 0.8560606241226196,
+          "location_loss": 0.36933577060699463,
+          "loss": 2.25750994682312,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.02503245323896408,
+          "val_activity_acc": 0.14141413569450378,
+          "val_activity_loss": 2.2662322521209717,
+          "val_location_acc": 0.2222222238779068,
+          "val_location_loss": 2.518872022628784,
+          "val_loss": 5.24041223526001,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.004969472996890545
+        },
+        {
+          "activity_acc": 0.24747474491596222,
+          "activity_loss": 1.7519303560256958,
+          "location_acc": 0.8888888955116272,
+          "location_loss": 0.3080365061759949,
+          "loss": 2.080205202102661,
+          "presence_acc": 1.0,
+          "presence_loss": 0.019915057346224785,
+          "val_activity_acc": 0.10101009905338287,
+          "val_activity_loss": 2.680145502090454,
+          "val_location_acc": 0.20202019810676575,
+          "val_location_loss": 3.2883191108703613,
+          "val_loss": 6.532571315765381,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.002718160394579172
+        }
+      ],
+      "parameters": 144063,
+      "validation": {
+        "presence": {
+          "n": 117,
+          "accuracy": 0.9401709401709402,
+          "precision": 0.86,
+          "recall": 0.9646464646464646,
+          "macro_f1": 0.9002800438329478,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              7,
+              92
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.2828282828282828,
+          "precision": 0.3414860681114551,
+          "recall": 0.2814814814814815,
+          "macro_f1": 0.1893230174081238,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              19,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              13,
+              0,
+              0
+            ],
+            [
+              2,
+              4,
+              8,
+              2,
+              2
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.1111111111111111,
+          "precision": 0.02691977691977692,
+          "recall": 0.1111111111111111,
+          "macro_f1": 0.04304864566058596,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              9,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              7,
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "epoch": 1,
+      "validation_score": 0.37755056896721917,
+      "test": {
+        "presence": {
+          "n": 117,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "macro_f1": 1.0,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              0,
+              99
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.2727272727272727,
+          "precision": 0.2703252032520325,
+          "recall": 0.2185185185185185,
+          "macro_f1": 0.1686127328329163,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              22,
+              0,
+              2,
+              1,
+              2
+            ],
+            [
+              18,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              15,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              11,
+              0,
+              5,
+              0,
+              2
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.1414141414141414,
+          "precision": 0.2723299245038376,
+          "recall": 0.1414141414141414,
+          "macro_f1": 0.10140086610674845,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              6,
+              0,
+              0,
+              0,
+              2,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              2,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              2,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              1,
+              3,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "LSTM": {
+      "history": [
+        {
+          "activity_acc": 0.1111111119389534,
+          "activity_loss": 1.9914815425872803,
+          "location_acc": 0.2626262605190277,
+          "location_loss": 1.3643484115600586,
+          "loss": 3.6940205097198486,
+          "presence_acc": 0.9019607901573181,
+          "presence_loss": 0.3348934054374695,
+          "val_activity_acc": 0.12121212482452393,
+          "val_activity_loss": 1.7424700260162354,
+          "val_location_acc": 0.1818181872367859,
+          "val_location_loss": 1.2691396474838257,
+          "val_loss": 3.8334481716156006,
+          "val_presence_acc": 0.7179487347602844,
+          "val_presence_loss": 0.4948124587535858
+        },
+        {
+          "activity_acc": 0.1666666716337204,
+          "activity_loss": 1.9076788425445557,
+          "location_acc": 0.469696968793869,
+          "location_loss": 1.2105212211608887,
+          "loss": 3.279522180557251,
+          "presence_acc": 0.984749436378479,
+          "presence_loss": 0.15699930489063263,
+          "val_activity_acc": 0.10101009905338287,
+          "val_activity_loss": 1.7528271675109863,
+          "val_location_acc": 0.21212121844291687,
+          "val_location_loss": 1.2434169054031372,
+          "val_loss": 3.7309327125549316,
+          "val_presence_acc": 0.811965823173523,
+          "val_presence_loss": 0.41496482491493225
+        },
+        {
+          "activity_acc": 0.16414141654968262,
+          "activity_loss": 1.866240382194519,
+          "location_acc": 0.5328282713890076,
+          "location_loss": 1.0898700952529907,
+          "loss": 3.057387590408325,
+          "presence_acc": 0.9934640526771545,
+          "presence_loss": 0.10357218235731125,
+          "val_activity_acc": 0.13131313025951385,
+          "val_activity_loss": 1.7524844408035278,
+          "val_location_acc": 0.2222222238779068,
+          "val_location_loss": 1.2482954263687134,
+          "val_loss": 3.6187613010406494,
+          "val_presence_acc": 0.9059829115867615,
+          "val_presence_loss": 0.30756676197052
+        },
+        {
+          "activity_acc": 0.1666666716337204,
+          "activity_loss": 1.8392728567123413,
+          "location_acc": 0.5959596037864685,
+          "location_loss": 0.9781171083450317,
+          "loss": 2.901885986328125,
+          "presence_acc": 0.9956427216529846,
+          "presence_loss": 0.08042014390230179,
+          "val_activity_acc": 0.08080808073282242,
+          "val_activity_loss": 1.7325865030288696,
+          "val_location_acc": 0.19191919267177582,
+          "val_location_loss": 1.2506715059280396,
+          "val_loss": 3.529696464538574,
+          "val_presence_acc": 0.94017094373703,
+          "val_presence_loss": 0.24355801939964294
+        },
+        {
+          "activity_acc": 0.21969696879386902,
+          "activity_loss": 1.811474323272705,
+          "location_acc": 0.6540403962135315,
+          "location_loss": 0.8933074474334717,
+          "loss": 2.7672066688537598,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.06288663297891617,
+          "val_activity_acc": 0.09090909361839294,
+          "val_activity_loss": 1.7168405055999756,
+          "val_location_acc": 0.2222222238779068,
+          "val_location_loss": 1.2546055316925049,
+          "val_loss": 3.5510332584381104,
+          "val_presence_acc": 0.9145299196243286,
+          "val_presence_loss": 0.2748052179813385
+        },
+        {
+          "activity_acc": 0.28535354137420654,
+          "activity_loss": 1.7250466346740723,
+          "location_acc": 0.7070707082748413,
+          "location_loss": 0.7868186235427856,
+          "loss": 2.5593652725219727,
+          "presence_acc": 1.0,
+          "presence_loss": 0.04644237458705902,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 1.7226437330245972,
+          "val_location_acc": 0.2525252401828766,
+          "val_location_loss": 1.249865174293518,
+          "val_loss": 3.43951153755188,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.17177130281925201
+        },
+        {
+          "activity_acc": 0.25,
+          "activity_loss": 1.7148513793945312,
+          "location_acc": 0.7348484992980957,
+          "location_loss": 0.7220059037208557,
+          "loss": 2.482940912246704,
+          "presence_acc": 1.0,
+          "presence_loss": 0.04311080649495125,
+          "val_activity_acc": 0.12121212482452393,
+          "val_activity_loss": 1.7243626117706299,
+          "val_location_acc": 0.2222222238779068,
+          "val_location_loss": 1.3131909370422363,
+          "val_loss": 3.469036102294922,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.13364727795124054
+        },
+        {
+          "activity_acc": 0.31060606241226196,
+          "activity_loss": 1.7019177675247192,
+          "location_acc": 0.7272727489471436,
+          "location_loss": 0.6873030066490173,
+          "loss": 2.420597553253174,
+          "presence_acc": 1.0,
+          "presence_loss": 0.036383699625730515,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 1.74407958984375,
+          "val_location_acc": 0.19191919267177582,
+          "val_location_loss": 1.3056700229644775,
+          "val_loss": 3.57291841506958,
+          "val_presence_acc": 0.9658119678497314,
+          "val_presence_loss": 0.21639300882816315
+        },
+        {
+          "activity_acc": 0.29797980189323425,
+          "activity_loss": 1.6524126529693604,
+          "location_acc": 0.7272727489471436,
+          "location_loss": 0.6620708107948303,
+          "loss": 2.3493850231170654,
+          "presence_acc": 1.0,
+          "presence_loss": 0.03244556859135628,
+          "val_activity_acc": 0.08080808073282242,
+          "val_activity_loss": 1.7539643049240112,
+          "val_location_acc": 0.23232322931289673,
+          "val_location_loss": 1.271784782409668,
+          "val_loss": 3.5831298828125,
+          "val_presence_acc": 0.9059829115867615,
+          "val_presence_loss": 0.24968889355659485
+        },
+        {
+          "activity_acc": 0.3181818127632141,
+          "activity_loss": 1.6195919513702393,
+          "location_acc": 0.7929292917251587,
+          "location_loss": 0.5678051710128784,
+          "loss": 2.2163119316101074,
+          "presence_acc": 1.0,
+          "presence_loss": 0.02580811269581318,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 1.7784442901611328,
+          "val_location_acc": 0.21212121844291687,
+          "val_location_loss": 1.3754783868789673,
+          "val_loss": 3.6092329025268555,
+          "val_presence_acc": 0.9658119678497314,
+          "val_presence_loss": 0.14533667266368866
+        },
+        {
+          "activity_acc": 0.3333333432674408,
+          "activity_loss": 1.5886573791503906,
+          "location_acc": 0.8383838534355164,
+          "location_loss": 0.515608549118042,
+          "loss": 2.1277830600738525,
+          "presence_acc": 1.0,
+          "presence_loss": 0.021952712908387184,
+          "val_activity_acc": 0.08080808073282242,
+          "val_activity_loss": 1.7736836671829224,
+          "val_location_acc": 0.23232322931289673,
+          "val_location_loss": 1.3752667903900146,
+          "val_loss": 3.5384700298309326,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.08558384329080582
+        },
+        {
+          "activity_acc": 0.38383838534355164,
+          "activity_loss": 1.49374520778656,
+          "location_acc": 0.8409090638160706,
+          "location_loss": 0.4805702567100525,
+          "loss": 2.0042567253112793,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.02065744623541832,
+          "val_activity_acc": 0.1515151560306549,
+          "val_activity_loss": 1.754727840423584,
+          "val_location_acc": 0.28282827138900757,
+          "val_location_loss": 1.338966965675354,
+          "val_loss": 3.5156917572021484,
+          "val_presence_acc": 0.9572649598121643,
+          "val_presence_loss": 0.12001509219408035
+        }
+      ],
+      "parameters": 160015,
+      "validation": {
+        "presence": {
+          "n": 117,
+          "accuracy": 0.9914529914529915,
+          "precision": 0.9736842105263157,
+          "recall": 0.994949494949495,
+          "macro_f1": 0.9839484154204967,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              1,
+              98
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.25252525252525254,
+          "precision": 0.19645962732919256,
+          "recall": 0.24444444444444446,
+          "macro_f1": 0.18874633431085044,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              0,
+              7,
+              7,
+              3,
+              1
+            ],
+            [
+              0,
+              9,
+              11,
+              6,
+              1
+            ],
+            [
+              0,
+              4,
+              12,
+              1,
+              1
+            ],
+            [
+              0,
+              5,
+              10,
+              3,
+              0
+            ],
+            [
+              0,
+              10,
+              6,
+              1,
+              1
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.1111111111111111,
+          "precision": 0.19581703857066177,
+          "recall": 0.1111111111111111,
+          "macro_f1": 0.1027344834856449,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              1,
+              2,
+              3,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              0,
+              3,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              4,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              4,
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              5,
+              3,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              2,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              3,
+              2,
+              1,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              3,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              4,
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "epoch": 6,
+      "validation_score": 0.42514307773899734,
+      "test": {
+        "presence": {
+          "n": 117,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "macro_f1": 1.0,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              0,
+              99
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.26262626262626265,
+          "precision": 0.17019851116625312,
+          "recall": 0.24814814814814815,
+          "macro_f1": 0.19905956112852663,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              11,
+              0,
+              6,
+              0,
+              10
+            ],
+            [
+              4,
+              0,
+              3,
+              0,
+              11
+            ],
+            [
+              4,
+              1,
+              9,
+              0,
+              4
+            ],
+            [
+              4,
+              0,
+              5,
+              0,
+              9
+            ],
+            [
+              8,
+              1,
+              3,
+              0,
+              6
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.09090909090909091,
+          "precision": 0.039473684210526314,
+          "recall": 0.09090909090909091,
+          "macro_f1": 0.04910959130406053,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              3,
+              4,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              6,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              4,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              5,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              7,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              5,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              7,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              4,
+              2,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "CNN-LSTM-Attention": {
+      "history": [
+        {
+          "activity_acc": 0.10101009905338287,
+          "activity_loss": 1.9445277452468872,
+          "location_acc": 0.28535354137420654,
+          "location_loss": 1.3566581010818481,
+          "loss": 3.66797137260437,
+          "presence_acc": 0.9389978051185608,
+          "presence_loss": 0.3642752170562744,
+          "val_activity_acc": 0.09090909361839294,
+          "val_activity_loss": 1.7210806608200073,
+          "val_location_acc": 0.2222222238779068,
+          "val_location_loss": 1.2583876848220825,
+          "val_loss": 3.5756208896636963,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.2930954694747925
+        },
+        {
+          "activity_acc": 0.11616161465644836,
+          "activity_loss": 1.942124366760254,
+          "location_acc": 0.42424243688583374,
+          "location_loss": 1.2072365283966064,
+          "loss": 3.271350622177124,
+          "presence_acc": 0.9978213310241699,
+          "presence_loss": 0.11912316083908081,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 1.7534236907958984,
+          "val_location_acc": 0.1818181872367859,
+          "val_location_loss": 1.3883987665176392,
+          "val_loss": 3.645275115966797,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.19083620607852936
+        },
+        {
+          "activity_acc": 0.1262626200914383,
+          "activity_loss": 1.960591197013855,
+          "location_acc": 0.6363636255264282,
+          "location_loss": 0.9315183758735657,
+          "loss": 2.9520668983459473,
+          "presence_acc": 1.0,
+          "presence_loss": 0.06200036406517029,
+          "val_activity_acc": 0.13131313025951385,
+          "val_activity_loss": 1.7549304962158203,
+          "val_location_acc": 0.1818181872367859,
+          "val_location_loss": 1.5137165784835815,
+          "val_loss": 3.769334077835083,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.1770133525133133
+        },
+        {
+          "activity_acc": 0.12878787517547607,
+          "activity_loss": 1.9494550228118896,
+          "location_acc": 0.7651515007019043,
+          "location_loss": 0.6219761967658997,
+          "loss": 2.6028687953948975,
+          "presence_acc": 1.0,
+          "presence_loss": 0.03167185187339783,
+          "val_activity_acc": 0.08080808073282242,
+          "val_activity_loss": 1.820128083229065,
+          "val_location_acc": 0.19191919267177582,
+          "val_location_loss": 1.9556227922439575,
+          "val_loss": 4.283514499664307,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.1398688703775406
+        },
+        {
+          "activity_acc": 0.12878787517547607,
+          "activity_loss": 1.9635905027389526,
+          "location_acc": 0.752525269985199,
+          "location_loss": 0.5796622633934021,
+          "loss": 2.569495677947998,
+          "presence_acc": 1.0,
+          "presence_loss": 0.025140726938843727,
+          "val_activity_acc": 0.1111111119389534,
+          "val_activity_loss": 1.8445643186569214,
+          "val_location_acc": 0.2525252401828766,
+          "val_location_loss": 1.834015965461731,
+          "val_loss": 4.2135515213012695,
+          "val_presence_acc": 1.0,
+          "val_presence_loss": 0.17303356528282166
+        },
+        {
+          "activity_acc": 0.13636364042758942,
+          "activity_loss": 1.9111007452011108,
+          "location_acc": 0.8358585834503174,
+          "location_loss": 0.4334496259689331,
+          "loss": 2.3612656593322754,
+          "presence_acc": 1.0,
+          "presence_loss": 0.016318069770932198,
+          "val_activity_acc": 0.13131313025951385,
+          "val_activity_loss": 1.8497161865234375,
+          "val_location_acc": 0.3030303120613098,
+          "val_location_loss": 1.8266578912734985,
+          "val_loss": 4.172652244567871,
+          "val_presence_acc": 0.9914529919624329,
+          "val_presence_loss": 0.13780632615089417
+        },
+        {
+          "activity_acc": 0.15909090638160706,
+          "activity_loss": 1.9033808708190918,
+          "location_acc": 0.8383838534355164,
+          "location_loss": 0.41102534532546997,
+          "loss": 2.3247876167297363,
+          "presence_acc": 1.0,
+          "presence_loss": 0.010978245176374912,
+          "val_activity_acc": 0.12121212482452393,
+          "val_activity_loss": 1.9246093034744263,
+          "val_location_acc": 0.24242424964904785,
+          "val_location_loss": 2.452021837234497,
+          "val_loss": 5.035343647003174,
+          "val_presence_acc": 0.9487179517745972,
+          "val_presence_loss": 0.22610150277614594
+        }
+      ],
+      "parameters": 163856,
+      "validation": {
+        "presence": {
+          "n": 117,
+          "accuracy": 0.9914529914529915,
+          "precision": 0.9736842105263157,
+          "recall": 0.994949494949495,
+          "macro_f1": 0.9839484154204967,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              1,
+              98
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.2222222222222222,
+          "precision": 0.08008429926238145,
+          "recall": 0.24444444444444446,
+          "macro_f1": 0.11548451548451548,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              15,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              18,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              14,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              10,
+              0
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.09090909090909091,
+          "precision": 0.02003220611916264,
+          "recall": 0.0909090909090909,
+          "macro_f1": 0.03115975072199422,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              7,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "epoch": 1,
+      "validation_score": 0.37686422720900215,
+      "test": {
+        "presence": {
+          "n": 117,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "macro_f1": 1.0,
+          "labels": [
+            "Empty",
+            "Present"
+          ],
+          "matrix": [
+            [
+              18,
+              0
+            ],
+            [
+              0,
+              99
+            ]
+          ]
+        },
+        "location": {
+          "n": 99,
+          "accuracy": 0.1919191919191919,
+          "precision": 0.1614111261872456,
+          "recall": 0.19629629629629627,
+          "macro_f1": 0.14559618441971384,
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "matrix": [
+            [
+              4,
+              0,
+              0,
+              18,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              18,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              13,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              9,
+              8
+            ],
+            [
+              3,
+              0,
+              0,
+              9,
+              6
+            ]
+          ]
+        },
+        "activity": {
+          "n": 99,
+          "accuracy": 0.18181818181818182,
+          "precision": 0.18517574057546007,
+          "recall": 0.1818181818181818,
+          "macro_f1": 0.12508898568527899,
+          "labels": [
+            "Nothing",
+            "Walking",
+            "Rotation",
+            "Jumping",
+            "Waving",
+            "Lying Down",
+            "Picking Up",
+            "Sitting Down",
+            "Standing Up"
+          ],
+          "matrix": [
+            [
+              4,
+              0,
+              0,
+              0,
+              6,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              8,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0,
+              6,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              6,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              8,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              7,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              7,
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              7,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              7,
+              4,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+﻿id,presence,location,activity,v1_presence,v1_activity,v1_location,v2_presence,v2_activity,v2_location
+act_1_1,1,A,Nothing,1,Rotation,E,1,Nothing,B
+act_1_2,1,A,Walking,1,Standing Up,A,1,Walking,A
+act_1_3,1,A,Rotation,1,Jumping,A,1,Walking,A
+act_1_4,1,A,Jumping,1,Lying Down,A,1,Jumping,D
+act_1_5,1,A,Waving,1,Rotation,E,1,Waving,A
+act_1_6,1,A,Lying Down,1,Lying Down,A,1,Standing Up,A
+act_1_7,1,A,Picking Up,1,Rotation,E,1,Standing Up,A
+act_1_8,1,A,Sitting Down,1,Jumping,A,1,Rotation,A
+act_1_9,1,A,Standing Up,1,Jumping,C,1,Sitting Down,A
+act_1_10,1,B,Nothing,1,Jumping,E,1,Nothing,D
+act_1_11,1,B,Walking,1,Rotation,E,1,Walking,A
+act_1_12,1,B,Rotation,1,Rotation,E,1,Rotation,A
+act_1_13,1,B,Jumping,1,Rotation,C,1,Waving,A
+act_1_14,1,B,Waving,1,Rotation,E,1,Waving,A
+act_1_15,1,B,Lying Down,1,Rotation,E,1,Waving,B
+act_1_16,1,B,Picking Up,1,Rotation,E,1,Rotation,D
+act_1_17,1,B,Sitting Down,1,Rotation,E,1,Rotation,A
+act_1_18,1,B,Standing Up,1,Lying Down,A,1,Standing Up,A
+act_1_19,1,C,Nothing,1,Rotation,C,1,Nothing,D
+act_1_20,1,C,Walking,1,Rotation,C,1,Walking,A
+act_1_21,1,C,Rotation,1,Lying Down,B,1,Rotation,A
+act_1_22,1,C,Jumping,1,Picking Up,C,1,Jumping,A
+act_1_23,1,C,Waving,1,Walking,A,1,Waving,D
+act_1_24,1,C,Lying Down,1,Rotation,A,1,Waving,A
+act_1_25,1,C,Picking Up,1,Lying Down,C,1,Rotation,C
+act_1_26,1,C,Sitting Down,1,Rotation,C,1,Standing Up,A
+act_1_27,1,C,Standing Up,1,Jumping,A,1,Sitting Down,A
+act_1_28,1,D,Nothing,1,Jumping,A,1,Nothing,B
+act_1_29,1,D,Walking,1,Jumping,C,1,Walking,A
+act_1_30,1,D,Rotation,1,Rotation,C,1,Rotation,A
+act_1_31,1,D,Jumping,1,Jumping,A,1,Jumping,B
+act_1_32,1,D,Waving,1,Rotation,E,1,Waving,D
+act_1_33,1,D,Lying Down,1,Jumping,A,1,Waving,A
+act_1_34,1,D,Picking Up,1,Rotation,C,1,Waving,C
+act_1_35,1,D,Sitting Down,1,Rotation,C,1,Sitting Down,A
+act_1_36,1,D,Standing Up,1,Rotation,C,1,Lying Down,C
+act_1_37,1,E,Nothing,1,Lying Down,A,1,Nothing,D
+act_1_38,1,E,Walking,1,Rotation,C,1,Walking,A
+act_1_39,1,E,Rotation,1,Rotation,A,1,Rotation,A
+act_1_40,1,E,Jumping,1,Rotation,A,1,Jumping,C
+act_1_41,1,E,Waving,1,Rotation,A,1,Waving,A
+act_1_42,1,E,Lying Down,1,Rotation,C,1,Lying Down,A
+act_1_43,1,E,Picking Up,1,Rotation,A,1,Picking Up,A
+act_1_44,1,E,Sitting Down,1,Rotation,C,1,Walking,A
+act_1_45,1,E,Standing Up,1,Rotation,A,1,Sitting Down,C
+act_1_46,1,A,Nothing,1,Jumping,E,1,Nothing,A
+act_1_47,1,A,Walking,1,Rotation,E,1,Walking,A
+act_1_48,1,A,Rotation,1,Rotation,C,1,Rotation,A
+act_1_49,1,A,Jumping,1,Rotation,C,1,Jumping,D
+act_1_50,1,A,Waving,1,Rotation,C,1,Waving,A
+act_1_51,1,A,Lying Down,1,Jumping,A,1,Lying Down,A
+act_1_52,1,A,Picking Up,1,Jumping,C,1,Rotation,A
+act_1_53,1,A,Sitting Down,1,Jumping,A,1,Rotation,A
+act_1_54,1,A,Standing Up,1,Rotation,C,1,Standing Up,A
+act_1_55,1,B,Nothing,1,Jumping,E,1,Nothing,B
+act_1_56,1,B,Walking,1,Rotation,C,1,Walking,A
+act_1_57,1,B,Rotation,1,Rotation,C,1,Rotation,A
+act_1_58,1,B,Jumping,1,Rotation,A,1,Jumping,A
+act_1_59,1,B,Waving,1,Jumping,A,1,Waving,B
+act_1_60,1,B,Lying Down,1,Rotation,E,1,Lying Down,A
+act_1_61,1,B,Picking Up,1,Rotation,A,1,Rotation,E
+act_1_62,1,B,Sitting Down,1,Rotation,E,1,Standing Up,B
+act_1_63,1,B,Standing Up,1,Jumping,E,1,Standing Up,A
+act_1_64,1,C,Nothing,1,Lying Down,C,1,Nothing,B
+act_1_65,1,C,Walking,1,Rotation,C,1,Walking,A
+act_1_66,1,C,Rotation,1,Walking,C,1,Walking,A
+act_1_67,1,C,Jumping,1,Walking,A,1,Jumping,D
+act_1_68,1,C,Waving,1,Walking,E,1,Waving,D
+act_1_69,1,C,Lying Down,1,Walking,E,1,Lying Down,C
+act_1_70,1,C,Picking Up,1,Nothing,E,1,Picking Up,A
+act_1_71,1,C,Sitting Down,1,Rotation,E,1,Sitting Down,A
+act_1_72,1,C,Standing Up,1,Jumping,C,1,Standing Up,A
+act_1_73,1,D,Nothing,1,Rotation,E,1,Nothing,D
+act_1_74,1,D,Walking,1,Rotation,E,1,Walking,A
+act_1_75,1,D,Rotation,1,Rotation,E,1,Rotation,D
+act_1_76,1,D,Jumping,1,Walking,E,1,Jumping,D
+act_1_77,1,D,Waving,1,Jumping,E,1,Waving,D
+act_1_78,1,D,Lying Down,1,Rotation,E,1,Lying Down,C
+act_1_79,1,D,Picking Up,1,Walking,E,1,Rotation,C
+act_1_80,1,D,Sitting Down,1,Rotation,A,1,Rotation,C
+act_1_81,1,D,Standing Up,1,Rotation,E,1,Standing Up,A
+act_1_82,1,E,Nothing,1,Walking,E,1,Nothing,E
+act_1_83,1,E,Walking,1,Waving,A,1,Walking,A
+act_1_84,1,E,Rotation,1,Waving,E,1,Rotation,C
+act_1_85,1,E,Jumping,1,Jumping,E,1,Walking,D
+act_1_86,1,E,Waving,1,Walking,E,1,Waving,B
+act_1_87,1,E,Lying Down,1,Rotation,A,1,Lying Down,C
+act_1_88,1,E,Picking Up,1,Walking,E,1,Rotation,C
+act_1_89,1,E,Sitting Down,1,Lying Down,B,1,Walking,A
+act_1_90,1,E,Standing Up,1,Waving,E,1,Standing Up,E
+act_1_91,1,A,Nothing,1,Walking,A,0,,
+act_1_92,1,A,Walking,1,Sitting Down,E,1,Walking,A
+act_1_93,1,A,Rotation,1,Walking,E,1,Rotation,C
+act_1_94,1,A,Jumping,1,Walking,E,1,Rotation,A
+act_1_95,1,A,Waving,1,Walking,A,1,Sitting Down,D
+act_1_96,1,A,Lying Down,1,Rotation,A,1,Lying Down,A
+act_1_97,1,A,Picking Up,1,Walking,A,1,Rotation,A
+act_1_98,1,A,Sitting Down,1,Walking,E,1,Walking,A
+act_1_99,1,A,Standing Up,1,Waving,E,1,Standing Up,A
+act_201_82,0,,,0,,,0,,
+act_201_83,0,,,0,,,0,,
+act_201_84,0,,,0,,,0,,
+act_201_85,0,,,0,,,0,,
+act_201_86,0,,,0,,,0,,
+act_201_87,0,,,0,,,0,,
+act_201_88,0,,,0,,,0,,
+act_201_89,0,,,0,,,0,,
+act_201_90,0,,,0,,,0,,
+act_201_91,0,,,0,,,0,,
+act_201_92,0,,,0,,,0,,
+act_201_93,0,,,0,,,0,,
+act_201_94,0,,,0,,,0,,
+act_201_95,0,,,0,,,0,,
+act_201_96,0,,,0,,,0,,
+act_201_97,0,,,0,,,0,,
+act_201_98,0,,,0,,,0,,
+act_201_99,0,,,0,,,0,,

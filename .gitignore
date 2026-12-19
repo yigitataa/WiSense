@@ -1,0 +1,40 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS, credentials and logs
+.DS_Store
+.env*
+kaggle.json
+*.log
+
+# Downloaded datasets, replay samples and local export archives
+*.zip
+*.npy
+*.npz
+*.mat
+*.keras
+*.h5
+*.hdf5
+/data/raw/*
+/data/processed/*
+/data/demo/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/data/demo/.gitkeep
+
+# Keep published evaluation results, exclude runtime model bundles
+/artifacts/*
+!/artifacts/figures/
+!/artifacts/metrics/
