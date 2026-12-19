@@ -170,6 +170,7 @@ export function Signal({
 export function Performance({ report }: { report: Report }) {
   const [key, setKey] = useState<Task>("activity"),
     [name, setName] = useState(report.best ?? "");
+  const [band, setBand] = useState("both");
   if (!report.best)
     return (
       <section className="panel blank">
@@ -182,8 +183,11 @@ export function Performance({ report }: { report: Report }) {
         <code>WiSense_export.zip</code>
       </section>
     );
-  const entry = report.models[name],
-    score = entry.test[key],
+  const models = report.deployment
+    ? { [report.best]: report.deployment, ...report.models }
+    : report.models;
+  const entry = models[name],
+    score = (entry.by_band?.[band] ?? entry.test)[key],
     top = Math.max(1, ...score.matrix.flat());
   return (
     <div className="performance">
@@ -204,6 +208,19 @@ export function Performance({ report }: { report: Report }) {
           ))}
         </div>
         <div className="scroll">
+          {report.deployment && (
+            <div className="tabs">
+              {["both", "2.4", "5"].map((b) => (
+                <button
+                  key={b}
+                  className={band === b ? "active" : ""}
+                  onClick={() => setBand(b)}
+                >
+                  {b === "both" ? "İki bant" : b.replace(".", ",") + " GHz"}
+                </button>
+              ))}
+            </div>
+          )}
           <table>
             <thead>
               <tr>
@@ -215,7 +232,7 @@ export function Performance({ report }: { report: Report }) {
               </tr>
             </thead>
             <tbody>
-              {Object.entries(report.models).map(([k, m]) => (
+              {Object.entries(models).map(([k, m]) => (
                 <tr
                   key={k}
                   className={name === k ? "current" : ""}
@@ -230,7 +247,9 @@ export function Performance({ report }: { report: Report }) {
                   {(
                     ["accuracy", "precision", "recall", "macro_f1"] as const
                   ).map((metric) => (
-                    <td key={metric}>{pct(m.test[key][metric])}</td>
+                    <td key={metric}>
+                      {pct((m.by_band?.[band] ?? m.test)[key][metric])}
+                    </td>
                   ))}
                 </tr>
               ))}
@@ -240,8 +259,18 @@ export function Performance({ report }: { report: Report }) {
         <p className="note">
           Precision ve recall makro ortalamadır. Konum ve aktivite yalnız gerçek
           tek kişili kayıtlarda ölçülür. <br />
-          Üç görevin ortalama doğrulama F1 puanına göre seçilen model ·{" "}
-          {report.best}
+          {report.deployment
+            ? "WiSenseV3 · " +
+              taskName[key] +
+              " · " +
+              ((
+                {
+                  classwise: "Sınıf bazlı ağırlıklar",
+                  mean: "Olasılık ortalaması",
+                } as Record<string, string>
+              )[report.deployment.selection[key].selected] ??
+                report.deployment.selection[key].selected)
+            : "Seçilen model · " + report.best}
         </p>
       </section>
       <div className="report-grid">
@@ -286,24 +315,30 @@ export function Performance({ report }: { report: Report }) {
         </section>
         <section className="panel">
           <h2>Eğitim eğrileri</h2>
-          <p>
-            {name} · Seçilen epoch {entry.epoch}
-          </p>
-          {["loss", "acc"].map((k) => (
-            <div key={k}>
-              <h3>
-                {taskName[key]} · {k === "loss" ? "Kayıp" : "Doğruluk"}
-              </h3>
-              <Lines
-                prefix={k}
-                unit="epoch"
-                labels={["Eğitim", "Doğrulama"]}
-                series={["", "val_"].map((p) =>
-                  entry.history.map((h) => h[p + key + "_" + k]),
-                )}
-              />
-            </div>
-          ))}
+          {entry.history.length === 0 ? (
+            <p>Eğitim eğrileri için tablodan tek bir ağ seçin.</p>
+          ) : (
+            <>
+              <p>
+                {name} · Seçilen epoch {entry.epoch}
+              </p>
+              {["loss", "acc"].map((k) => (
+                <div key={k}>
+                  <h3>
+                    {taskName[key]} · {k === "loss" ? "Kayıp" : "Doğruluk"}
+                  </h3>
+                  <Lines
+                    prefix={k}
+                    unit="epoch"
+                    labels={["Eğitim", "Doğrulama"]}
+                    series={["", "val_"].map((p) =>
+                      entry.history.map((h) => h[p + key + "_" + k]),
+                    )}
+                  />
+                </div>
+              ))}
+            </>
+          )}
         </section>
       </div>
     </div>

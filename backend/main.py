@@ -5,7 +5,7 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from ml.preprocess import CONFIG
+import os
 from .replay import Replay, ROOT
 
 
@@ -19,6 +19,10 @@ def create_app(folder: Path | None = None):
         source = ROOT / "artifacts"
         if not (source / "models/best.keras").exists():
             source = ROOT / "data/processed"
+        if folder is None and os.getenv("WISENSE_VERSION") == "3":
+            source = ROOT / "data/processed/v3"
+            if not (source / "models/best.keras").exists():
+                raise FileNotFoundError("Run python -m scripts.import_v3 <export.zip>")
         app.state.engine = Replay(folder or source)
         yield
 
@@ -27,9 +31,10 @@ def create_app(folder: Path | None = None):
     @app.get("/api/health")
     def health(request: Request):
         engine = request.app.state.engine
+        band = engine.config["wifi_band"]
         return {"model": engine.metrics["best"] if engine.metrics else None,
-                "samples": len(engine.records), "environment": CONFIG["environment"],
-                "band": CONFIG["wifi_band"], "duration_ms": CONFIG["seconds"] * 1000}
+                "samples": len(engine.records), "environment": engine.config["environment"],
+                "band": " / ".join(band) if isinstance(band, list) else band, "duration_ms": engine.config["seconds"] * 1000}
 
     @app.get("/api/samples")
     def samples(request: Request):

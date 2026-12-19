@@ -153,8 +153,8 @@ function Shell() {
           WiSense
         </h2>
         <p>
-          WiMANS veri setinin 2,4 GHz sınıf kayıtlarını üçer saniyelik kesitler
-          halinde oynatır. Telefonun veya bilgisayarın Wi-Fi sinyalini okumaz.
+          WiMANS veri setinin sınıf kayıtlarını üçer saniyelik kesitler halinde
+          oynatır. Telefonun veya bilgisayarın Wi-Fi sinyalini okumaz.
         </p>
         <p>
           Simülasyonda A–E etiketleri yaklaşık bölgeyi gösterir. Kroki ölçekli
@@ -307,7 +307,11 @@ function Dashboard({
         </div>
         <div className="player">
           <label className="choose">
-            <span>Test kaydı</span>
+            <span>
+              Test kaydı{" "}
+              {frame.wifi_band &&
+                "· " + frame.wifi_band.replace(".", ",") + " GHz"}
+            </span>
             <strong>{frame.id}</strong>
             <ChevronDown />
             <select
@@ -320,7 +324,8 @@ function Dashboard({
             >
               {samples.map((s, i) => (
                 <option key={s.id} value={i}>
-                  {i + 1}. {s.id} ·{" "}
+                  {i + 1}. {s.id}{" "}
+                  {s.wifi_band && s.wifi_band.replace(".", ",") + " GHz"} ·{" "}
                   {s.truth.location
                     ? s.truth.location + " / " + value(s.truth, "activity")
                     : "Oda boş"}

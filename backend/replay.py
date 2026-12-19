@@ -19,6 +19,8 @@ class Replay:
         self.predictor = None
         self.records = {}
         self.metrics = None
+        self.pack = None
+        self.config = CONFIG
         path = self.folder / "demo/index.json"
         if not path.exists():
             return
@@ -29,7 +31,22 @@ class Replay:
                 raise ValueError("Invalid sample id")
             self.records[key] = sample
         if (self.folder / "models/best.keras").exists():
-            self.predictor = Predictor(self.folder)
+            self.config = json.loads((self.folder / "config.json").read_text())
+            if self.config["version"] == 3:
+                from v3.predict import Predictor as V3Predictor
+                from v3.features import INPUTS
+                self.predictor = V3Predictor(self.folder)
+                with np.load(self.folder / "demo/samples.npz", allow_pickle=False) as pack:
+                    if pack["ids"].tolist() != list(self.records):
+                        raise ValueError("V3 demo order mismatch")
+                    self.pack = {k: pack[k] for k in (*INPUTS, "trace")}
+                shapes = dict(self.config["input_shapes"], trace=[100, 3])
+                for k, a in self.pack.items():
+                    if list(a.shape) != [len(records), *shapes[k]] or not np.isfinite(a).all():
+                        raise ValueError(k)
+                self.positions = {key: i for i, key in enumerate(self.records)}
+            else:
+                self.predictor = Predictor(self.folder)
             self.metrics = json.loads((self.folder / "metrics/results.json").read_text())
             if self.metrics["best"] != self.predictor.model.name:
                 raise ValueError("Metrics and model mismatch")
@@ -37,6 +54,8 @@ class Replay:
     def read(self, key):
         if key not in self.records:
             raise KeyError(key)
+        if self.pack is not None:
+            return {k: v[self.positions[key]] for k, v in self.pack.items()}
         x = np.load(self.folder / "demo" / f"{key}.npy", allow_pickle=False)
         if x.shape != (CONFIG["bins"], 2 * int(np.prod(CONFIG["axes"]))) or not np.isfinite(x).all():
             raise ValueError("Unexpected signal shape or values")
@@ -48,8 +67,9 @@ class Replay:
         if self.predictor is not None:
             with self.lock:
                 prediction = self.predictor.predict(x)
-        duration = CONFIG["seconds"] * 1000
+        trace = x["trace"] if self.pack is not None else x[:, [0, 90, 180]]
+        duration = self.config["seconds"] * 1000
         return dict(**self.records[key], prediction=prediction, duration_ms=duration,
-                    time_ms=((np.arange(len(x)) + .5) * duration / len(x)).tolist(),
-                    signal=x[:, [0, 90, 180]].T.astype(float).round(5).tolist(),
+                    time_ms=((np.arange(len(trace)) + .5) * duration / len(trace)).tolist(),
+                    signal=trace.T.astype(float).round(5).tolist(),
                     unit="mean log(1 + amplitude)", channels=[0, 90, 180])

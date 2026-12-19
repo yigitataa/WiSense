@@ -31,7 +31,9 @@ def finish(frame, f, data, params, root):
         history=json.loads((root/'resume'/name/'log.json').read_text()) if name in models else []
         entry=dict(history=history,epoch=1+int(np.argmax([h['val_quality'] for h in history])) if history else None,parameters=candidate.count_params(),validation=score(candidate,data['validation']),test=score(candidate,data['test']))
         if name in models: result['models'][name]=entry
-        else: result['deployment'].update(entry)
+        else:
+            result['deployment'].update(entry)
+            entry = result['deployment']
         for band in ('2.4','5'):
             part=tuple({k:v[bands==band] for k,v in group.items()} for group in data['test'])
             entry.setdefault('by_band',{})[band]=score(candidate,part)

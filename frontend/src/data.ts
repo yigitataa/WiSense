@@ -5,7 +5,7 @@ export type Label = {
   location: string | null;
   activity: string | null;
 };
-export type Sample = { id: string; truth: Label };
+export type Sample = { id: string; wifi_band?: string; truth: Label };
 export type Frame = Sample & {
   signal: number[][];
   time_ms: number[];
@@ -28,17 +28,16 @@ export type Score = {
   labels: string[];
   n: number;
 };
+type Result = {
+  history: Record<string, number>[];
+  test: Record<Task, Score>;
+  epoch: number | null;
+  by_band?: Record<string, Record<Task, Score>>;
+};
 export type Report = {
   best: string | null;
-  models: Record<
-    string,
-    {
-      history: Record<string, number>[];
-      test: Record<Task, Score>;
-      epoch: number;
-      validation_score: number;
-    }
-  >;
+  models: Record<string, Result>;
+  deployment?: Result & { selection: Record<Task, { selected: string }> };
 };
 export const taskName = {
   presence: "İnsan varlığı",
